@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "catalogVersion": "2026.12.2",
-  "generatedAt": "2026-12-05T10:28:25Z",
+  "catalogVersion": "2026.12.3",
+  "generatedAt": "2026-12-16T20:01:31Z",
   "apps": [
     {
       "id": "portal_connect",
@@ -660,6 +660,70 @@
       "accentColor": "#FB923C"
     },
     {
+      "id": "vlc",
+      "name": "VLC for Android",
+      "package": "org.videolan.vlc",
+      "versionName": "3.7.1",
+      "versionCode": 13070106,
+      "category": "Медиа и плееры",
+      "description": "Всеядный открытый медиаплеер для Android TV: воспроизведение с USB, SMB/NFS/UPnP NAS, все кодеки и субтитры без рекламы.",
+      "changelog": "Официальная сборка VideoLAN VLC v3.7.1 (arm64-v8a) с интерфейсом Android TV.",
+      "iconUrl": "https://raw.githubusercontent.com/ilnert/flowingstation-apps/main/icons/org.videolan.vlc_13070106.png",
+      "downloadUrl": "https://github.com/ilnert/flowingstation-apps/releases/download/apps-v1/vlc-org.videolan.vlc-v3.7.1-c13070106.apk",
+      "sha256": "bea9ea0cdecfd8f461ef305d2afe5d1ac1459cfb9156acce2f615788a486de74",
+      "sizeBytes": 47990842,
+      "minSdk": 17,
+      "accentColor": "#F97316"
+    },
+    {
+      "id": "nova_player",
+      "name": "Nova Video Player",
+      "package": "org.courville.nova",
+      "versionName": "6.6.15",
+      "versionCode": 2677959,
+      "category": "Медиа и плееры",
+      "description": "Открытый видеоплеер для Android TV с автозагрузкой постеров и описаний (TMDB), поддержкой SMB/SFTP/UPnP NAS и OpenSubtitles.",
+      "changelog": "Официальная сборка Nova Video Player v6.6.15 (arm64-v8a).",
+      "iconUrl": "https://raw.githubusercontent.com/ilnert/flowingstation-apps/main/icons/org.courville.nova_2677959.webp",
+      "downloadUrl": "https://github.com/ilnert/flowingstation-apps/releases/download/apps-v1/nova_player-org.courville.nova-v6.6.15-c2677959.apk",
+      "sha256": "76408b7447c0835b61f24da78ec0d242cffe28f84b062768ef286b767c2d39ab",
+      "sizeBytes": 33696965,
+      "minSdk": 23,
+      "accentColor": "#0EA5E9"
+    },
+    {
+      "id": "kodi",
+      "name": "Kodi",
+      "package": "org.xbmc.kodi",
+      "versionName": "21.3",
+      "versionCode": 2103000,
+      "category": "Медиа и плееры",
+      "description": "Полноценный домашний медиацентр с открытым исходным кодом: фильмы, сериалы, музыка, NAS, IPTV/PVR и тысячи плагинов.",
+      "changelog": "Официальная стабильная сборка Kodi 21.3 Omega (arm64-v8a).",
+      "iconUrl": "https://raw.githubusercontent.com/ilnert/flowingstation-apps/main/icons/org.xbmc.kodi_2103000.png",
+      "downloadUrl": "https://github.com/ilnert/flowingstation-apps/releases/download/apps-v1/kodi-org.xbmc.kodi-v21.3-c2103000.apk",
+      "sha256": "34e7526705a038fa12f70161d0c1cc38f10deb0fee305b46fbd46ff015d05b44",
+      "sizeBytes": 68167494,
+      "minSdk": 21,
+      "accentColor": "#0284C7"
+    },
+    {
+      "id": "jellyfin_tv",
+      "name": "Jellyfin TV",
+      "package": "org.jellyfin.androidtv",
+      "versionName": "0.20.2",
+      "versionCode": 200299,
+      "category": "Медиа и плееры",
+      "description": "Официальный клиент домашнего медиасервера Jellyfin для Android TV: библиотека фильмов, сериалов и музыки с пульта ДУ.",
+      "changelog": "Официальный релиз Jellyfin for Android TV v0.20.2.",
+      "iconUrl": "https://raw.githubusercontent.com/ilnert/flowingstation-apps/main/icons/org.jellyfin.androidtv_200299.png",
+      "downloadUrl": "https://github.com/ilnert/flowingstation-apps/releases/download/apps-v1/jellyfin_tv-org.jellyfin.androidtv-v0.20.2-c200299.apk",
+      "sha256": "c7e2c84f916a43d8403b117d64cfd289d0fac16fa86233e9aa06acdf90ac9701",
+      "sizeBytes": 29957352,
+      "minSdk": 23,
+      "accentColor": "#8B5CF6"
+    },
+    {
       "id": "fmplay",
       "name": "FMPLAY",
       "package": "ru.fmplay",
@@ -836,6 +900,22 @@
       "accentColor": "#38BDF8"
     },
     {
+      "id": "localsend",
+      "name": "LocalSend",
+      "package": "org.localsend.localsend_app",
+      "versionName": "1.19.1",
+      "versionCode": 663,
+      "category": "Браузеры и файлы",
+      "description": "Открытый аналог AirDrop для мгновенной передачи APK, видео и файлов с iPhone, Android, Windows и macOS по локальному Wi-Fi.",
+      "changelog": "Официальный релиз LocalSend v1.19.1 (arm64-v8a).",
+      "iconUrl": "https://raw.githubusercontent.com/ilnert/flowingstation-apps/main/icons/org.localsend.localsend_app_663.png",
+      "downloadUrl": "https://github.com/ilnert/flowingstation-apps/releases/download/apps-v1/localsend-org.localsend.localsend_app-v1.19.1-c663.apk",
+      "sha256": "9e392521bab55d38a893b506da66700a5712b874fea63182932ed0b8aa8ccf2d",
+      "sizeBytes": 46890169,
+      "minSdk": 24,
+      "accentColor": "#0D9488"
+    },
+    {
       "id": "freezeyou",
       "name": "FreezeYou!",
       "package": "cf.playhi.freezeyou",
@@ -850,6 +930,54 @@
       "sizeBytes": 3800643,
       "minSdk": 16,
       "accentColor": "#38BDF8"
+    },
+    {
+      "id": "anydesk",
+      "name": "AnyDesk",
+      "package": "com.anydesk.anydeskandroid",
+      "versionName": "9.1.0",
+      "versionCode": 90100,
+      "category": "Утилиты",
+      "description": "Удалённый доступ и управление экраном станции с ПК или смартфона для быстрой настройки и технической поддержки.",
+      "changelog": "Официальный APK AnyDesk v9.1.0 с сайта anydesk.com (универсальная сборка, arm64-v8a).",
+      "iconUrl": "https://raw.githubusercontent.com/ilnert/flowingstation-apps/main/icons/com.anydesk.anydeskandroid_90100.png",
+      "downloadUrl": "https://github.com/ilnert/flowingstation-apps/releases/download/apps-v1/anydesk-com.anydesk.anydeskandroid-v9.1.0-c90100.apk",
+      "sha256": "0d667fe5d929563e1c8b26a9c5082f2e8921817a818337c20268c11d16016d67",
+      "sizeBytes": 48241627,
+      "minSdk": 21,
+      "accentColor": "#EF443B"
+    },
+    {
+      "id": "rustdesk",
+      "name": "RustDesk",
+      "package": "com.carriez.flutter_hbb",
+      "versionName": "1.5.5",
+      "versionCode": 2073,
+      "category": "Утилиты",
+      "description": "Открытый клиент удалённого рабочего стола (альтернатива AnyDesk без коммерческих ограничений и с поддержкой своего сервера).",
+      "changelog": "Официальный релиз RustDesk v1.5.5 (aarch64/arm64-v8a).",
+      "iconUrl": "https://raw.githubusercontent.com/ilnert/flowingstation-apps/main/icons/com.carriez.flutter_hbb_2073.png",
+      "downloadUrl": "https://github.com/ilnert/flowingstation-apps/releases/download/apps-v1/rustdesk-com.carriez.flutter_hbb-v1.5.5-c2073.apk",
+      "sha256": "44070174170b24618cb8539355173fa2e5bb158835a408a751ac52c58baea67f",
+      "sizeBytes": 29335738,
+      "minSdk": 22,
+      "accentColor": "#2563EB"
+    },
+    {
+      "id": "key_mapper",
+      "name": "Key Mapper",
+      "package": "io.github.sds100.keymapper",
+      "versionName": "4.7.2-foss",
+      "versionCode": 298,
+      "category": "Утилиты",
+      "description": "Открытый инструмент переназначения кнопок пульта ДУ, геймпада и клавиатуры: запуск приложений, короткие/долгие нажатия и макросы.",
+      "changelog": "Официальная FOSS-сборка Key Mapper v4.7.2.",
+      "iconUrl": "https://raw.githubusercontent.com/ilnert/flowingstation-apps/main/icons/io.github.sds100.keymapper_298.png",
+      "downloadUrl": "https://github.com/ilnert/flowingstation-apps/releases/download/apps-v1/key_mapper-io.github.sds100.keymapper-v4.7.2-c298.apk",
+      "sha256": "916575a9b2a196e539a1505eddeee772e946a9ea251fb8d5c5c29e0c9d7c3e2b",
+      "sizeBytes": 15073006,
+      "minSdk": 26,
+      "accentColor": "#2563EB"
     }
   ]
 }
